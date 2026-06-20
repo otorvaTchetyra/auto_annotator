@@ -1,11 +1,12 @@
 # YOLOv11x Auto-Annotator
 
-> Automatic image annotation pipeline — replace weeks of manual labeling with minutes of GPU inference.
+> Built by **[Daniil Tchetyrkin](https://www.linkedin.com/in/daniil-tchetyrkin)** — automatic image annotation pipeline that replaces weeks of manual labeling with minutes of GPU inference.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![YOLOv11](https://img.shields.io/badge/YOLOv11x-ultralytics-00FFFF)
 ![COCO](https://img.shields.io/badge/COCO-80_classes-orange)
 ![License](https://img.shields.io/badge/License-MIT-green)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniil_Tchetyrkin-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniil-tchetyrkin)
 
 ---
 
@@ -127,5 +128,9 @@ Run on **Kaggle** (free GPU):
 
 ## Author
 
-**Daniil Tchetyrkin** — ML Engineer  
-[GitHub](https://github.com/otorvaTchetyra)
+**Daniil Tchetyrkin** — ML enthusiast, building towards a career in computer vision and deep learning.
+
+I designed and implemented this pipeline from scratch: model selection (YOLOv11x for max accuracy), coordinate normalization to YOLO format, batch inference loop, and visualization output — all tested on diverse real-world images.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-daniil--tchetyrkin-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniil-tchetyrkin)
+[![GitHub](https://img.shields.io/badge/GitHub-otorvaTchetyra-181717?logo=github&logoColor=white)](https://github.com/otorvaTchetyra)
