@@ -1,0 +1,9 @@
+*.pt
+__pycache__/
+*.pyc
+.env
+results.png
+portfolio_gallery.png
+test_images/labels/
+test_images/visualized/bus.jpg
+test_images/visualized/zidane.jpg
